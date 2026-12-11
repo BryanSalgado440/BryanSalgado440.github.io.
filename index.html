@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Una Sorpresa Para Ti ❤️</title>
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
@@ -76,11 +76,17 @@
         </div>
     </div>
 
-    <!-- CARTA PARA TI (9 páginas) -->
-    <div id="letter-modal" class="modal">
-        <div class="letter-content">
+    <!-- CARTA PARA TI (10 páginas) -->
+    <div id="letter-modal" class="modal letter-modal-container">
+        <div class="shooting-stars-container"></div>
+        <div class="letter-content fade-transition">
             <span class="close-letter-button">&times;</span>
             <h2 id="modal-title">Unas Palabras Solo Para Ti...</h2>
+            
+            <div class="letter-actions-top">
+                <button id="skip-typing-button" class="skip-btn" style="display: none;">Mostrar texto completo ⏩</button>
+            </div>
+
             <div id="letter-text" class="letter-text-box">
                 <!-- Página 1: Original -->
                 <div class="letter-page active">
@@ -111,7 +117,7 @@
                     <p>💖 Hola mi amor 💝</p>
                     <p>🥰 ¡Feliz aniversario! 💞</p>
                     <p>Ya llevamos 2 meses juntitos y eso me alegra muchísimo. Quiero decirle que te quiero por encima de todo. Admiro tu valentía, esa fuerza silenciosa con la que enfrentas el mundo y aún así eliges quedarte a mi lado. Me sorprende tu determinación, la manera en que arriesgas por nosotros sin miedo, sin dudas, con el corazón abierto 💖. Cada gesto tuyo es una prueba viva de que el amor verdadero no se dice... se demuestra. Te quiero por encima de todo, porque nadie más que tú ha sabido enseñarme el verdadero sentido de las promesas: no son palabras lanzadas al viento, son decisiones diarias, es elegirnos incluso en las tormentas, es sostener mi mano cuando tiembla. Eres tú... mi lugar favorito en medio del caos, el té de cada mañana que despierta mi alma, el fuego que enciende mis ganas de vivir, mis sueños tomando forma, mi poesía hecha latido. Eres la única galaxia que quiero habitar, porque en tus brazos encontré universo, y en tu amor... mi eternidad 💝</p>
-                    <p>Estos dos meses han sido muy felices a tu lado, Nicol. Me siento el hombre más afortunado del mundo, ya que eres mi novia. Me siento muy feliz contigo, mis sentimientos son mucho más grandes de lo que puedo expresar con palabras. Eres una mujer que me tiene completamente loco de amor y lleno de sentimientos bonitos, cosa que antes de conocerte nunca había sentido a esta intensidad. Cada día mi amor por ti crece más; eres la mujer que siempre soñé con encontrar algún día. Y contigo puedo decir felizmente que he cumplido mi sueño. Somos jóvenes y estamos iniciando quizás en la vida, pero firmemente sé que quiero pasar el resto de mi vida contigo, si me lo permites, amor 🥹. Soñar ya juntos y cumplir nuestras metas con el apoyo y motivación del uno hacia el otro. Me emociona ver nuestras fotografías juntos, recordar los momentos en que hemos estado el uno para el otro, sobre todo en persona. Eres la mujer que me provoca nervios al verla a los ojos o simplemente al hablarle. Aunque ya seamos una pareja, siento eso aún y quizá por mucho tiempo más lo siga sentientiendo. Hemos ido progresando de a poco en nuestra relación; comenzamos con las llamadas y, sin darnos cuenta, ya hemos hecho dos videollamadas 🤭. Qué en esa última videollamada me sentía muy feliz de acompañarte mientras trabajabas en casa. Observarte mientras trabajas concentradamente me llenó el corazón y confirmó todo lo que siento por ti. Son detalles que valoro muchísimo y destaco en nuestra relación, que a pesar de estar a miles de kilómetros nos sentimos cerca y buscamos la manera para que sea así. Te quiero muchísimo, Nicol. No es posible no emocionarme al estar escribiendo esta carta para ti. De una forma diferente, ya en tu página web, pero con la misma base: está escrita con el corazón que curaste y cuidaste durante todos estos años y del que con toda confianza digo que "eres dueña de mi corazón 💝". Quiero construir contigo recuerdos que el tiempo no pueda borrar, abrazos, que curen los días difíciles y sonrisas que iluminen nuestras llamadas. Porque quererte se ha vuelto mi forma favorita de vivir, te quiero muchísimo, mi amor. Espero que te haya gustado esta carta, quiero comentarle que ya tiene habilitada la opción de las fotos juntos. Por si no las haz visto 🤭. Con esto terminaré su carta. Te quiero muchísimo Nicol 💞. Gracias por estos 2 meses de relación y seguiremos sumando muchísimos más a la lista. Le envío un fuerte abrazo y un beso en la frente. ¡Feliz aniversario! 🥰💝</p>
+                    <p>Estos dos meses han sido muy felices a tu lado, Nicol. Me siento el hombre más afortunado del mundo, ya que eres mi novia. Me siento muy feliz contigo, mis sentimientos son mucho más grandes de lo que puedo expresar con palabras. Eres una mujer que me tiene completamente loco de amor y lleno de sentimientos bonitos, cosa que antes de conocerte nunca había sentido a esta intensidad. Cada día mi amor por ti crece más; eres la mujer que siempre soñé con encontrar algún día. Y contigo puedo decir felizmente que he cumplido mi sueño. Somos jóvenes y estamos iniciando quizás en la vida, pero firmemente sé que quiero pasar el resto de mi vida contigo, si me lo permites, amor 🥹. Soñar ya juntos y cumplir nuestras metas con el apoyo y motivación del uno hacia el otro. Me emociona ver nuestras fotografías juntos, recordar los momentos en que hemos estado el uno para el otro, sobre todo en persona. Eres la mujer que me provoca nervios al verla a los ojos o simplemente al hablarle. Aunque ya seamos una pareja, siento eso aún y quizá por mucho tiempo más lo siga sintiendo. Hemos ido progresando de a poco en nuestra relación; comenzamos con las llamadas y, sin darnos cuenta, ya hemos hecho dos videollamadas 🤭. Qué en esa última videollamada me sentía muy feliz de acompañarte mientras trabajabas en casa. Observarte mientras trabajas concentradamente me llenó el corazón y confirmó todo lo que siento por ti. Son detalles que valoro muchísimo y destaco en nuestra relación, que a pesar de estar a miles de kilómetros nos sentimos cerca y buscamos la manera para que sea así. Te quiero muchísimo, Nicol. No es posible no emocionarme al estar escribiendo esta carta para ti. De una forma diferente, ya en tu página web, pero con la misma base: está escrita con el corazón que curaste y cuidaste durante todos estos años y del que con toda confianza digo que "eres dueña de mi corazón 💝". Quiero construir contigo recuerdos que el tiempo no pueda borrar, abrazos, que curen los días difíciles y sonrisas que iluminen nuestras llamadas. Porque quererte se ha vuelto mi forma favorita de vivir, te quiero muchísimo, mi amor. Espero que te haya gustado esta carta, quiero comentarle que ya tiene habilitada la opción de las fotos juntos. Por si no las haz visto 🤭. Con esto terminaré su carta. Te quiero muchísimo Nicol 💞. Gracias por estos 2 meses de relación y seguiremos sumando muchísimos más a la lista. Le envío un fuerte abrazo y un beso en la frente. ¡Feliz aniversario! 🥰💝</p>
                     <p><strong>Bryan y Nicol 11/04/2026</strong></p>
                 </div>
                 <!-- Página 4: 3 Meses -->
@@ -202,24 +208,8 @@
                     <p>💖 ¡Feliz aniversario, 8 meses juntitos, mi amor. Mi güzel 👀 💖</p>
                     <p><strong>💖 11/10 💖</strong></p>
                 </div>
-            </div>
-            
-            <!-- NUEVOS CONTROLES PARA CARTA PARA TI -->
-            <div class="letter-controls">
-                <button id="prev-page" class="nav-btn">⬅ Atrás</button>
-                <button id="skip-typing" class="nav-btn skip-btn">Mostrar texto ⏩</button>
-                <button id="next-page" class="nav-btn">Siguiente ➡</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- CARTA ANIVERSARIO (9 MESES) -->
-    <div id="anniversary-modal" class="modal">
-        <div class="letter-content">
-            <span class="close-anniversary-button close-letter-button">&times;</span>
-            <h2>Feliz Aniversario, Mi Amor 💍</h2>
-            <div id="anniversary-text" class="letter-text-box">
-                <div class="anniversary-page active">
+                <!-- Página 10: 9 Meses -->
+                <div class="letter-page">
                     <p>💖 Hola mi amorcito, mi hermosa mujer que me tiene totalmente enamorado 💖</p>
                     <p>&nbsp;</p>
                     <p>Mi amor, ya vamos por otro mesecito juntos; me siento muy feliz de estar a tu lado y hoy celebrar otro mes más de nuestra relación ☺️. Este mes ha sido uno de los más intensos que hemos vivido, si lo vemos entre paréntesis: usted fue a ver a sus coreanos en octubre, al paso de los días vio la llegada de la Cuchita y todo lo que conllevó eso después cuando trajo a sus gatitos, de usted verse con vestido de novia aunque fuera un disfraz, y pues los momentos sin ánimos que tuve ese fin de semana por el fallecimiento de Komanche. Fue totalmente una montaña rusa la que especialmente usted ha vivido; sabemos lo emocionante y difícil que fue todo lo que vivió 🥺. Pero a pesar de todo esto, siempre estuvimos juntos como el gran equipo que somos; me siento muy orgulloso de ti, ya que, a pesar de estar rodeada de problemas, por así decirlo, al no encontrar paz en tu casa o en el trabajo, seguiste adelante sin rendirte, amor, demostraste lo fuerte que eres y me dejaste acompañarte, apoyarte y animarte cuando lo necesitaste, amor 🥹. Cada día me siento más feliz a tu lado, independientemente de las cosas que la vida nos pueda traer, ya que en los momentos negativos estuvimos juntos y, sobre todo tú, que a pesar de tener un domingo pésimo me estuviste animando cuando yo estaba sin ánimos, y recién al día siguiente supe toda la situación y pude estar para ti. Tú fuiste la que nos mantuvo ese domingo como equipo y después estuve yo apoyándote; creo que eso demuestra el gran equipo que somos, amor. Agradezco enormemente a la mujer que tengo a mi lado y lo fuerte que es cuando debe serlo 🥹. Estuviste conmigo en uno de los días más especiales que has vivido en tu vida; a pesar de estar concentrada en vivir tu experiencia, de cumplir tu sueño de pequeña, me mantuviste presente ese día que solamente era para ti, tu hermana y tu mamá. Esos detalles a los que quizá otra persona no le da valor, yo sí se lo doy; es un valor muy especial para mí, lo que provoca que esté más enamorado de la mujer que tengo a mi lado. Verte con ese vestido de novia, aunque sabemos que fue un disfraz, me hizo emocionarme hasta las lágrimas por algo que quizá pensaba verte en el futuro si todo va bien, ya que te digo con toda seguridad que quiero pasar el resto de mi vida contigo, siendo mi pareja, mi mujer y, quién sabe, si Dios quiere y es posible, mi futura esposa; pero para que no te asustes, será en unos buenos años 🤭. Primero debemos vivir la experiencia de novios al 100% e iremos al ritmo que juntos decidamos, sin presiones y sin apuros, para que no se me asuste, ¿vale? jsjsjs 👀. Me encanta todo de usted y lo digo con todo el corazón; al paso de los meses y a pesar de la distancia, siento, y me atrevo a decir esto por los dos, que nos sentimos con más ganas de estar juntos 🥰. Decirnos mutuamente y con toda seguridad que usted es mía como yo soy suyo 💞. La noche del lunes me quede hasta pasadas las 3 de la mañana (después de llegar de donde mi prima) viendo nuestras fotos del verano y yo unos pantallazos de sus mensajes que me gustaron en esos días. Me llegó todo ese sentimiento, revivir los nervios previos a decirle a tus papás que oficialmente éramos pareja, recordar esa tarde de charlas en el parque con la incertidumbre de no saber si nuestra historia iba a subir de nivel a ser algo verdaderamente serio y de nosotros, o algo que quizá hubiese comenzado a perderse al paso del tiempo, ya que, como bien sabemos, la historia sería muy diferente si usted no hubiese tenido la valentía, el sentimiento y la fuerza de darme una oportunidad, ya que sabemos la desilusión que habías vivido en un momento de tu vida, la cual te marcó fuertemente y no querías ni quieres vivir eso nuevamente. Le agradezco por confesarme sus sentimientos, por permitirle a su corazón creer en mí, por darme la oportunidad de ser su pareja y por permitirnos comenzar a pensar en un nosotros 🥹. Si antes sentía que estaba enamorado de usted ahora lo siento de una forma que no tienes idea, amor, estoy loco por usted 🥰. No cambiaría nada de nuestra historia, ya que todo comenzó de una verdadera nada, siendo unos simples desconocidos que asumimos que no estaríamos por mucho tiempo en la vida del otro; solo esperábamos que uno de los dos dejara de responder los mensajes, lo que, felizmente, puedo decir que nunca sucedió 💞. Y como antes se lo había dicho: Me diste la oportunidad de amarte, el privilegio de ser tu pareja y formar parte de tu vida, sé que somos muy jóvenes, pero sí que quiero compartir el resto de mi vida contigo Nicol 🥹. Contigo he descubierto que no se necesita una vida perfecta para ser feliz, que a veces basta una persona que te haga sentir querido, que te escuche, que se preocupe por ti y que te demuestre con pequeños detalles que eres importante. Te quiero y puedo decir que no solamente me gustas en tus mejores días, tambien me gustas en los días que ni tu misma sabes explicar lo que sientes y en los días que sientes que el mundo se le cae encima 🥺. Después de haberme enamorado de ti, me di cuenta de que en realidad nunca me había enamorado de nadie 🥹💖</p>
@@ -237,10 +227,40 @@
                     <p>PD: Esté día podemos pedir un deseo en nuestra relación 👀🤭</p>
                 </div>
             </div>
+            <div class="letter-controls">
+                <button id="prev-page" class="nav-btn">⬅ Atrás</button>
+                <button id="next-page" class="nav-btn">Siguiente ➡</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CARTA ANIVERSARIO (10 MESES) -->
+    <div id="anniversary-modal" class="modal letter-modal-container">
+        <div class="shooting-stars-container"></div>
+        <div class="letter-content fade-transition">
+            <span class="close-anniversary-button close-letter-button">&times;</span>
+            <h2>Feliz Aniversario, Mi Amor 💍</h2>
             
-            <!-- NUEVOS CONTROLES PARA CARTA ANIVERSARIO -->
-            <div class="letter-controls anniversary-controls">
-                <button id="skip-typing-anniversary" class="nav-btn skip-btn">Mostrar texto ⏩</button>
+            <div class="letter-actions-top">
+                <button id="skip-anniversary-btn" class="skip-btn" style="display: none;">Mostrar texto completo ⏩</button>
+            </div>
+
+            <div id="anniversary-text" class="letter-text-box">
+                <div class="anniversary-page active">
+                    <p>💖 Holiwis, mi amorcito, mi hermosísima mujer, que me tiene totalmente enamorado y loco 💖</p>
+                    <p>&nbsp;</p>
+                    <p>Mi amor, primero que nada, me disculpo por la hora en que vengo a hacerle su carta, pero por cosas de mis estudios, el tiempo ha sido menos para poder enfocarme en verdad en las siguientes palabras que quiero decirle. Pero ya hoy he encontrado el momento para hacerlo y hacerlo feliz. Ya que hoy 11 de diciembre del años 2026 cumplimos felizmente ¡10 mesesitos, mi amor! 🥰. Me siento muy feliz por ello y sé que usted igual, ya que he leído su hermosa carta, mi amor; no te negaré que me emocioné al leerla. A pesar de que usted diga o sienta que no encuentra las palabras adecuadas para describir todo lo que siente, sí las encuentra, mi amor, y son justamente las que hacen que me emocione de esta manera 🥹. Gracias por ser la mujer que eres, nunca me cansaré de decírtelo y espero que nunca te canses de escucharlo, ya que eres la mujer que siempre he querido a mi lado y ahora que en verdad puedo decir con toda seguridad que eres mía, no puedo dejar pasar la oportunidad de decírtelo a cada rato 🤭. Como bien mencionabas en tu carta, hemos pasado momentos difíciles los cuales este año nos han dejado bastante mal en su momento, pero con el apoyo que nos damos como pareja hemos ido superando esos momentos difíciles para así poder volver a estar bien; nunca nos hemos dejado solos y agradezco mucho que en tus momentos difíciles me dejes estar para ti, como tú lo has estado para mí 💖</p>
+                    <p>&nbsp;</p>
+                    <p>Es posible que en esta ocasión mi carta sea más cortita que en otras ocasiones, pero eso no significa que te esté dejando de querer; solo que, ya a estas alturas, las palabras no se igualan a los sentimientos que siento por ti. Eres mi gran adoración, mi fascinación hecha persona, el deseo más tentador que tengo en la vida y la mujer con quien en verdad quiero pasar el resto de la mía, riéndonos, superando nuestras metas juntos, estando el uno para el otro cuando lo necesitemos y, lo más importante, queriéndonos sin límites y sin miedo por el resto de nuestras vidas 💞. No sé qué nos pueda deparar el futuro o cómo pueden cambiar nuestras vidas, pero lo que sí sé es que quiero estar contigo por el resto de mi vida. Eres la mujer que vale la pena completamente; nunca dudes de ello, mi amor. Solo veo todo lo que has logrado y cómo cada día vas progresando, mi amor. Me siento muy orgulloso de la mujer que tengo a mi lado y por todo lo que ha ido obteniendo y superando. Eres una mujer completamente fuerte y que lo ha demostrado cuando debe serlo. Eres completamente un ejemplo a seguir, amor, por todo lo que has ido logrando a lo largo de tu vida. Nunca dejes que nadie te haga dudar de eso y, si me lo permites, siempre te recordaré lo verdaderamente valiosa que eres, Nicol. No sé en serio cómo pude derribar los muros que tenías en tu corazón para que me dieras la oportunidad de ser tu pareja y ahora estemos celebrando 10 meses felices juntos, pero lo que sí sé es que te cuidaré como lo más preciado que tiene mi vida 🥹. De hacerte sentir verdaderamente querida y deseada por una persona que no solo ve tu lado físico, sino que también ve tu lado sentimental, de niña y todas las versiones de ti que me encantan y que seguramente aún tendré que conocer ☺️. Eres lo mejor que ha pasado en mi vida desde el principio, desde esa primera vez que nos vimos como unos completos desconocidos con la seguridad de que nunca volveríamos a hablar, y véanos, ahora, después de más de 3 años celebrando nuestro décimo aniversario por fin juntos. Y deseando poder seguir aniversarios a tu lado. Quiero seguir conociéndote por el resto de mi vida, amor; ya mi vida no puede estar sin tí ✨️❤️. </p>
+                    <p>&nbsp;</p>
+                    <p>Quiero seguir haciéndola sentir orgullosa de mí, como yo lo estoy de ti 💞. Que tengas un gran día, mi amor. ¡Feliz décimo aniversario! 🥰 Te envío un fuerte abrazo acompañado de un beso en la frente y otro en esos labios que tanto deseo probar 🤭. Nunca olvides que siempre estoy a tu lado, en cada pasito que das y en cada cosita que debes hacer durante tu día a día; juntos sacamos nuestros días adelante, mi amor 🥹. Somos un gran equipo de vida. Me tienes completamente loco por tí. Y quiero hacerte sentir feliz por el resto de nuestras vidas ❤️</p>
+                    <p>&nbsp;</p>
+                    <p>💖 Te quiero muchísimo. Te adoro de una forma que no tienes idea, mi amor 💖</p>
+                    <p>&nbsp;</p>
+                    <p>💖 ¡Feliz aniversario, 10 meses juntitos, mi amor. Mi hermosa, princesa 💖</p>
+                    <p>&nbsp;</p>
+                    <p><strong>💖11/12💖</strong></p>
+                </div>
             </div>
         </div>
     </div>
