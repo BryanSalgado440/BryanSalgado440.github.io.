@@ -285,6 +285,7 @@ function updateLetterPage() {
         else if(currentPageIdx === 6) title.innerText = "Seis Meses Inolvidables 💍";
         else if(currentPageIdx === 7) title.innerText = "Siete Meses de Magia ✨";
         else if(currentPageIdx === 8) title.innerText = "Ocho Meses Contigo 💖";
+        else if(currentPageIdx === 9) title.innerText = "Nueve Meses de Amor 💍";
     }
 
     if (prevBtn) prevBtn.style.display = (currentPageIdx === 0) ? 'none' : 'inline-block';
