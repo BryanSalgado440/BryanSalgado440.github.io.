@@ -93,7 +93,9 @@ p#message { font-size: 1.25em; color: #444; font-weight: 600; line-height: 1.6; 
     max-width: 750px; 
     width: 92vw; 
     height: 84vh; 
+    height: 84dvh;
     max-height: 84vh;
+    max-height: 84dvh;
     position: relative; 
     text-align: left; 
     display: flex; 
@@ -102,7 +104,18 @@ p#message { font-size: 1.25em; color: #444; font-weight: 600; line-height: 1.6; 
 }
 .close-letter-button { font-family: 'Quicksand', sans-serif; position: absolute; top: 12px; right: 20px; color: #8d6e63; font-size: 32px; font-weight: bold; cursor: pointer; transition: 0.3s; z-index: 10; }
 .close-letter-button:hover { color: #5d4037; }
-.letter-content h2 { font-family: 'Dancing Script', cursive; color: #c83b50; font-size: 2.4em; margin: 0 auto 15px auto; text-align: center; border-bottom: 2px solid rgba(200, 59, 80, 0.3); padding-bottom: 8px; flex-shrink: 0; }
+.letter-content h2 { font-family: 'Dancing Script', cursive; color: #c83b50; font-size: 2.4em; margin: 0 auto 10px auto; text-align: center; border-bottom: 2px solid rgba(200, 59, 80, 0.3); padding-bottom: 8px; flex-shrink: 0; }
+
+/* CONTENEDOR SUPERIOR DEL BOTÓN DE SALTAR ESCRITURA (PROTEGIDO CONTRA COLAPSO EN MÓVIL) */
+.letter-actions-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    margin-bottom: 8px;
+    width: 100%;
+    z-index: 5;
+}
 
 /* BLOQUE DE TEXTO INTERNO CON SCROLL SEGURO */
 .letter-text-box, #letter-text, #anniversary-text { 
@@ -149,11 +162,18 @@ body.modal-open {
 }
 
 .skip-btn {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
     background: #d7ccc8;
     color: #5d4037;
-    font-size: 0.8em;
-    padding: 6px 12px;
-    display: none; 
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.85em;
+    padding: 8px 16px;
+    display: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
 }
 .skip-btn:hover {
     background: #bcaaa4;
@@ -169,16 +189,16 @@ body.modal-open {
     body { padding: 10px; align-items: flex-start; }
     .container { padding: 20px 15px; max-width: 100%; }
     h1 { font-size: 2em; }
-    .letter-content { padding: 20px 15px; width: 96vw; height: 86vh; max-height: 86vh; }
+    .letter-content { padding: 20px 15px; width: 96vw; height: 86vh; height: 86dvh; max-height: 86vh; max-height: 86dvh; }
     .extra-buttons { flex-direction: column; align-items: center; gap: 10px; }
     .extra-buttons button { width: 100%; max-width: 100%; }
 }
 
 @media (max-width: 480px) {
     h1 { font-size: 1.6em; }
-    .letter-content h2 { font-size: 1.5em; margin-bottom: 10px; }
+    .letter-content h2 { font-size: 1.5em; margin-bottom: 8px; padding-right: 25px; }
     .letter-text-box p, #letter-text p, #anniversary-text p { font-size: 1.05em; line-height: 2; }
     .letter-controls { gap: 6px; }
     .nav-btn { padding: 6px 12px; font-size: 0.8em; }
-    .skip-btn { padding: 6px 10px; font-size: 0.75em; }
+    .skip-btn { padding: 7px 14px; font-size: 0.8em; }
 }
