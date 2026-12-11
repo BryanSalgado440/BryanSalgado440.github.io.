@@ -133,9 +133,9 @@ let currentTypingContent = "";
 let currentSkipButton = null;
 
 const anniversaryPlaylist = [
-    "Música_aniversario/Punaladas.mp3", 
-    "Música_aniversario/I_Wouldn't_Mind_by_He_Is_We.mp3", 
-    "Música_aniversario/Magia.mp3"
+    "Música_aniversario/Punaladas.mp3",
+    "canciones-carta/Beele_mi_refe.mp3",
+    "canciones-carta/A_Thousand_Years.mp3"
 ];
 let currentAnniversaryIdx = 0;
 let isAnniversaryActive = false;
