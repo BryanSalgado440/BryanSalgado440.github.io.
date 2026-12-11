@@ -224,7 +224,7 @@ function typeWriter(element, htmlContent, container, isAnniversary = false) {
     
     currentTypingElement = element;
     currentTypingContent = htmlContent;
-    currentSkipButton = document.getElementById(isAnniversary ? 'skip-typing-anniversary' : 'skip-typing');
+    currentSkipButton = document.getElementById(isAnniversary ? 'skip-anniversary-btn' : 'skip-typing-button');
     
     if (currentSkipButton) currentSkipButton.style.display = 'inline-block';
 
@@ -259,9 +259,9 @@ function skipTyping() {
         if (currentSkipButton) currentSkipButton.style.display = 'none';
     }
 }
-const skipBtn = document.getElementById('skip-typing');
+const skipBtn = document.getElementById('skip-typing-button');
 if (skipBtn) skipBtn.addEventListener('click', skipTyping);
-const skipAnniBtn = document.getElementById('skip-typing-anniversary');
+const skipAnniBtn = document.getElementById('skip-anniversary-btn');
 if (skipAnniBtn) skipAnniBtn.addEventListener('click', skipTyping);
 
 function updateLetterPage() {
@@ -362,6 +362,7 @@ if (prevPageBtn) {
 
 function closeAllLetters() {
     clearInterval(typingInterval);
+    if (currentSkipButton) currentSkipButton.style.display = 'none';
     document.querySelectorAll('.modal').forEach(m => {
         if(m.id !== 'gallery-modal') m.classList.remove('visible');
     });
